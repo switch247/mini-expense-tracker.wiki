@@ -13,20 +13,6 @@ This wiki provides an overview of the "Expense Tracker" application, a web appli
 * **Visualizations:** Track spending trends and budget progress through interactive charts and graphs.
 * **User-Friendly Interface:** Intuitive and easy-to-use interface with a clean and modern design.
 
-**Technologies Used:**
-
-* **Frontend:** 
-    * React
-    * Next.js
-    * Tailwind CSS
-* **Backend:**
-    * Node.js
-    * Express.js
-    * MongoDB (or other suitable database)
-* **AI Integration:**
-    * OpenAI API 
-
-
 **License:**
 
 This project is licensed under the MIT License. See the `LICENSE` file for more details.
@@ -106,25 +92,3 @@ Remember to keep the wiki concise, informative, and easy to navigate for users.
 * **Installation instructions:** Step-by-step guide to set up the development environment and run the application locally.
 * **Configuration:** Explain how to configure environment variables (e.g., API keys).
 
-**6. Contributing**
-
-* Guidelines for contributing to the project (code style, testing, etc.).
-* How to submit pull requests.
-* Code of Conduct.
-
-**7. License**
-
-* Information about the project's license (e.g., MIT License).
-
-**8. Contact**
-
-* How to contact the project maintainers (e.g., email, Discord server).
-
-This structure provides a comprehensive overview of your Expense Tracker project and serves as a valuable resource for developers and contributors. You can customize it further to include more specific details about your project, such as:
-
-* **Road Map:** Future plans and development milestones.
-* **Troubleshooting:** Common issues and their solutions.
-* **Deployment Guide:** Instructions for deploying the application to a production environment.
-* **Screenshots/Demos:** Visual examples of the application's user interface.
-
-Remember to keep the wiki updated as the project evolves.
